@@ -2,126 +2,120 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#17131d">
-<title>13 Days of Us ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#241323">
+<title>A Little Surprise for My Baby Girl</title>
 <style>
-:root{--bg:#17131d;--panel:#241d2b;--rose:#e9a6bd;--gold:#e8cf9b;--muted:#c1b4c2;--white:#fff8fb}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--white);background:radial-gradient(ellipse at 50% -10%,#503349 0%,transparent 55%),var(--bg);font-family:Georgia,serif}
-button,input{font:inherit}.hidden{display:none!important}
-#gate{min-height:100vh;display:grid;place-items:center;padding:24px}
-.gate-card{width:min(440px,100%);text-align:center;padding:34px 26px;border:1px solid #76566b;border-radius:24px;background:linear-gradient(145deg,#2b2231,#1e1925);box-shadow:0 25px 80px #0006}
-.symbol{font-size:42px;color:var(--rose);animation:pulse 2.4s infinite}
-@keyframes pulse{50%{transform:scale(1.12);opacity:.75}}
-.kicker{font:600 10px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
-h1{font-size:clamp(38px,9vw,64px);font-weight:400;line-height:1.02;margin:18px 0 12px}
-h1 em{color:var(--rose);font-weight:400}.sub{font:13px/1.8 Arial,sans-serif;color:var(--muted)}
-input{width:100%;margin:22px 0 12px;padding:14px 16px;border:1px solid #76566b;border-radius:12px;background:#17131d;color:white;outline:none;text-align:center}
-input:focus{border-color:var(--rose)}.btn{border:0;border-radius:12px;padding:13px 20px;background:var(--rose);color:#281923;cursor:pointer;font:600 12px Arial,sans-serif;letter-spacing:.08em}
-.error{min-height:18px;color:#ffb4c1;font:12px Arial,sans-serif;margin-top:12px}
-main{width:min(920px,92%);margin:auto;padding:42px 0 65px}
-header{text-align:center}.orbit{height:112px;display:grid;place-items:center;position:relative;margin:10px auto}
-.orbit:before,.orbit:after{content:"";position:absolute;width:88px;height:88px;border:1px solid #e9a6bd55;border-radius:50%;animation:spin 14s linear infinite}
-.orbit:after{width:112px;height:112px;border-color:#e8cf9b33;animation-direction:reverse}
-@keyframes spin{to{transform:rotate(360deg)}}
-.orbit span{font-size:42px;color:var(--rose);z-index:1}
-.subtitle{max-width:520px;margin:auto;font:13px/1.8 Arial,sans-serif;color:var(--muted)}
-.rule{height:1px;background:linear-gradient(90deg,transparent,#806579,transparent);margin:28px 0}
-.section-title{text-align:center;font-size:26px;font-weight:400;margin:0 0 8px}
-.section-note{text-align:center;font:12px Arial,sans-serif;color:var(--muted);margin:0 0 22px}
-.days{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
-.day{min-height:100px;text-align:left;padding:13px 11px;border:1px solid #594655;border-radius:15px;color:var(--white);background:linear-gradient(145deg,#2b2231,#1e1925);cursor:pointer;transition:.22s}
-.day:hover:not(:disabled){transform:translateY(-3px);border-color:var(--rose)}
-.day:disabled{opacity:.48;cursor:not-allowed}.day .num{display:block;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.14em;margin-bottom:12px}
-.day .name{display:block;font-size:14px;line-height:1.35}.day .state{display:block;color:var(--muted);font:10px Arial,sans-serif;margin-top:9px}
-.day.today{border-color:var(--rose);box-shadow:inset 0 0 0 1px #e9a6bd44}.day.special{background:linear-gradient(145deg,#483044,#29202d);border-color:#b78c9e}
-.panel{display:none;margin-top:20px;padding:25px;border:1px solid #76566b;border-radius:18px;background:linear-gradient(145deg,#2b2231,#1d1824)}
-.panel.show{display:block;animation:rise .4s ease both}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.eyebrow{font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
-.panel h2{font-weight:400;font-size:29px;color:var(--rose);margin:12px 0}
-.panel p{font:14px/1.9 Arial,sans-serif;color:#eee3ed;white-space:pre-line;margin:0}
-.footer{text-align:center;color:#9d8e9d;font:11px/1.8 Arial,sans-serif;margin-top:30px}
-@media(max-width:600px){main{padding-top:28px}.days{grid-template-columns:repeat(3,1fr);gap:8px}.day{min-height:92px;padding:11px 9px}.day .name{font-size:13px}}
+:root{--bg:#21111f;--bg2:#32182f;--rose:#d99aaa;--gold:#d8b477;--cream:#fff3ed;--muted:#c9b6c2;--panel:rgba(255,245,242,.07);--line:rgba(216,180,119,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#512744 0%,#2c172b 42%,#1b101d 100%);color:var(--cream);font-family:Georgia,"Times New Roman",serif;min-height:100vh;overflow-x:hidden}
+body:before,body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0}
+body:before{opacity:.17;background-image:radial-gradient(#f4c8d2 1px,transparent 1px);background-size:49px 49px}
+body:after{background:linear-gradient(120deg,transparent 25%,rgba(255,220,225,.025),transparent 75%)}
+button,input{font:inherit}.hidden{display:none!important}.screen{position:relative;z-index:1;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 18px}
+.panel{width:min(100%,650px);text-align:center;padding:clamp(26px,6vw,54px);border:1px solid var(--line);border-radius:25px;background:linear-gradient(145deg,rgba(255,255,255,.085),rgba(255,255,255,.025));box-shadow:0 25px 90px rgba(0,0,0,.35);backdrop-filter:blur(12px)}
+.eyebrow{font:600 10px/1.6 Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(35px,8vw,62px);line-height:1.06;font-weight:400;margin:17px 0 14px;color:#fbe8e5}
+h1 em{font-style:normal;color:var(--rose)}.sub{font:14px/1.8 Arial,sans-serif;color:var(--muted);max-width:440px;margin:0 auto}
+.seal{width:94px;height:94px;margin:0 auto 25px;border:1px solid rgba(216,180,119,.65);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:35px;box-shadow:0 0 0 8px rgba(216,180,119,.045),0 0 42px rgba(216,180,119,.16);animation:pulse 3.5s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 13px rgba(216,180,119,.025),0 0 58px rgba(216,180,119,.25);transform:scale(1.025)}}
+.field{display:flex;gap:9px;max-width:430px;margin:28px auto 0;flex-wrap:wrap}
+input{flex:1;min-width:180px;padding:15px 16px;border:1px solid rgba(216,180,119,.4);border-radius:12px;background:rgba(20,10,20,.55);color:white;outline:none}
+input:focus{border-color:var(--rose);box-shadow:0 0 0 3px rgba(217,154,170,.12)}
+.btn{border:0;border-radius:12px;padding:15px 21px;background:linear-gradient(120deg,#d8b477,#e8b7c1);color:#2b1726;font:700 11px Arial,sans-serif;letter-spacing:.12em;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.07)}.error{height:18px;color:#ffbdc8;font:12px Arial,sans-serif;margin-top:9px}
+#app{position:relative;z-index:1;max-width:1080px;margin:auto;padding:28px 18px 70px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0 24px;border-bottom:1px solid var(--line);font:10px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.topbar strong{color:var(--gold);font-weight:600}.hero{text-align:center;padding:55px 10px 38px}.hero h1{font-size:clamp(34px,7vw,58px)}.hero .sub{max-width:560px}
+.countdown{display:inline-flex;gap:10px;align-items:center;margin-top:23px;padding:10px 16px;border:1px solid var(--line);border-radius:30px;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:.08em}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:20px}
+.day{border:1px solid var(--line);background:var(--panel);border-radius:17px;padding:20px 17px;text-align:left;min-height:155px;display:flex;flex-direction:column;transition:.2s}
+.day.available{cursor:pointer}.day.available:hover{transform:translateY(-3px);border-color:rgba(217,154,170,.7);background:rgba(255,255,255,.1)}
+.day .num{font:10px Arial,sans-serif;letter-spacing:.18em;color:var(--gold)}.day h3{font-size:19px;font-weight:400;margin:12px 0 8px}.day p{font:11px/1.5 Arial,sans-serif;color:var(--muted);margin:0}.day .status{margin-top:auto;padding-top:14px;font:9px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--rose)}
+.day.locked{opacity:.48}.day.special{border-color:rgba(217,154,170,.55);background:linear-gradient(145deg,rgba(217,154,170,.12),rgba(216,180,119,.06))}
+.footer{text-align:center;color:#a994a4;font:10px/1.8 Arial,sans-serif;margin-top:38px}
+.modal{position:fixed;inset:0;z-index:5;background:rgba(12,7,14,.82);display:none;align-items:center;justify-content:center;padding:18px;backdrop-filter:blur(9px)}
+.modal.open{display:flex}.modal-card{width:min(100%,680px);max-height:88vh;overflow:auto;border:1px solid var(--line);border-radius:23px;padding:clamp(24px,5vw,46px);background:linear-gradient(145deg,#3a2037,#211321);box-shadow:0 25px 90px #0008;position:relative}
+.close{position:absolute;right:16px;top:13px;background:none;border:0;color:var(--muted);font-size:26px;cursor:pointer}
+.modal-date{font:10px Arial,sans-serif;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}.modal-card h2{font-size:clamp(29px,6vw,43px);font-weight:400;margin:13px 0 22px}.message{font-size:17px;line-height:1.85;color:#f5e8e5}.quote{margin:26px 0 0;padding:16px 18px;border-left:2px solid var(--rose);color:#e6b8c5;font-size:17px;line-height:1.6;font-style:italic}
+.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.photo-slot{min-height:170px;border:1px dashed rgba(216,180,119,.55);border-radius:14px;display:grid;place-items:center;padding:15px;text-align:center;color:var(--muted);font:11px/1.6 Arial,sans-serif;background:rgba(0,0,0,.12)}.photo-slot img{width:100%;height:100%;max-height:260px;object-fit:cover;border-radius:11px}
+.final-card{text-align:center}.final-card .seal{margin-top:6px}
+@media(max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}.topbar{font-size:9px}.day{min-height:145px;padding:16px 13px}}
+@media(max-width:430px){.grid{grid-template-columns:1fr 1fr;gap:9px}.day h3{font-size:16px}.day p{font-size:10px}.field{display:grid}.field input,.field button{width:100%}.photo-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<section id="gate">
- <div class="gate-card">
-  <div class="symbol">♡</div>
-  <div class="kicker">A little something is waiting</div>
-  <h1>Just for <em>you</em></h1>
-  <p class="sub">Some stories have a little secret door.<br>Enter the key to open yours.</p>
-  <form id="login">
-   <input id="password" type="password" placeholder="Enter the secret password" autocomplete="off" aria-label="Password">
-   <button class="btn" type="submit">UNLOCK THE SURPRISE</button>
+<section id="gate" class="screen">
+ <div class="panel">
+  <div class="seal">✦</div>
+  <div class="eyebrow">A little journey · made with care</div>
+  <h1>A Little Surprise<br><em>for My Baby Girl</em></h1>
+  <p class="sub">A few little memories from our story, one day at a time.</p>
+  <form id="login" class="field">
+   <input id="password" type="password" placeholder="Enter your secret password" autocomplete="off" aria-label="Secret password">
+   <button class="btn" type="submit">OPEN YOUR SURPRISE</button>
   </form>
-  <div class="error" id="error" aria-live="polite"></div>
+  <div id="error" class="error"></div>
+  <div class="footer">DECEMBER 10 — DECEMBER 23<br>Some stories are made of little moments.</div>
  </div>
 </section>
-<main id="site" class="hidden">
- <header>
-  <div class="kicker">A small countdown · December 2026</div>
-  <div class="orbit"><span>♥</span></div>
-  <h1>13 Days <em>of Us</em></h1>
-  <p class="subtitle">Not every surprise needs to be revealed at once.<br>A little clue, a little memory, and a little more curiosity each day.</p>
+
+<main id="app" class="hidden">
+ <div class="topbar"><strong>A LITTLE SURPRISE FOR MY BABY GIRL</strong><span>DECEMBER 10 — 23, 2026</span></div>
+ <header class="hero">
+  <div class="eyebrow">A little chapter, every day</div>
+  <h1>Our little story,<br><em>one day at a time.</em></h1>
+  <p class="sub">Thirteen small pages. A few beginnings, shared memories, and little things worth keeping.</p>
+  <div class="countdown" id="countdown">COUNTDOWN TO DECEMBER 23</div>
  </header>
- <div class="rule"></div>
- <h2 class="section-title">Your little surprises</h2>
- <p class="section-note">A new door opens each day. Come back whenever you like.</p>
- <section class="days" id="days"></section>
- <section class="panel" id="panel" aria-live="polite">
-  <div class="eyebrow" id="panelDay"></div>
-  <h2 id="panelTitle"></h2>
-  <p id="panelText"></p>
- </section>
- <p class="footer">Made with care, one little memory at a time. <span style="color:#e9a6bd">♥</span><br>Some surprises are worth waiting for.</p>
+ <section class="grid" id="days"></section>
+ <div class="footer">MADE WITH CARE · ONE LITTLE MEMORY AT A TIME</div>
 </main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <article class="modal-card">
+  <button class="close" id="close" aria-label="Close">×</button>
+  <div class="modal-date" id="modalDate"></div>
+  <h2 id="modalTitle"></h2>
+  <div class="message" id="modalBody"></div>
+  <div class="quote" id="modalQuote"></div>
+  <div class="photo-grid hidden" id="photoGrid">
+   <div class="photo-slot"><img src="assets/photos/college-memory-1.jpg" alt="A college memory, photo one" onerror="this.remove();this.parentElement.textContent='College memory photo 1 — add college-memory-1.jpg here.'"></div>
+   <div class="photo-slot"><img src="assets/photos/college-memory-2.jpg" alt="A college memory, photo two" onerror="this.remove();this.parentElement.textContent='College memory photo 2 — add college-memory-2.jpg here.'"></div>
+  </div>
+ </article>
+</div>
+
 <script>
-/* A playful gate for a personal surprise, not strong security. */
-const PASSCODE = "Surendran Gokila Priya";
-const start = new Date(2026, 11, 10);
-const today = new Date(); today.setHours(0,0,0,0);
-const entries = [
- ["A little beginning","A little something is waiting here. Not everything has to be revealed on the first day…","A small hello is all it takes to begin a story."],
- ["A tiny clue","Some moments look ordinary when they happen. Later, they become the ones we keep close.","Keep this little clue safe."],
- ["The first hello","December 23, 2025 — the day a conversation began.","One small message became the beginning of many memories."],
- ["A question","What if the best memories are made from the simplest moments?","More of your story is waiting behind the next door."],
- ["A date to remember","February 1, 2026 — a date that means something special to two people.","Some dates stay in the heart."],
- ["A journey","A first journey together can turn an ordinary day into a favourite memory.","The little details matter most."],
- ["A familiar feeling","A smile, a conversation, a moment you wish could last a little longer.","There is more to discover."],
- ["A special day","A sports-day evening, music, and a memory worth keeping.","Some moments become part of your story."],
- ["A little mystery","Not every clue gives away the whole story. Some are just here to make you smile.","The next reveal is getting closer."],
- ["A memory outside the usual","A first outing can make a familiar place feel new.","A little adventure belongs in every story."],
- ["A surprise visit","Sometimes, the best moments are the ones you didn't see coming.","One more secret is on its way."],
- ["Tomorrow's little hint","You have found so many little pieces. Tomorrow, one more clue will appear.","The countdown is almost complete."],
- ["The final teaser","Some stories deserve more than one page. Some memories deserve to be revisited.","A bigger surprise is waiting on December 23."]
+const PASSWORD = "Surendran Gokila Priya"; // Client-side gate only; not secure access control.
+const previewMode = new URLSearchParams(location.search).get("preview") === "1";
+const days = [
+{date:"DECEMBER 10, 2026",title:"The Little Envelope",body:"Every lovely story has a beginning. This little space is a collection of moments, feelings, and tiny surprises made just for you. Nothing loud or grand—just something thoughtful, waiting to unfold one day at a time.",quote:"A small surprise can hold a whole lot of meaning."},
+{date:"DECEMBER 11, 2026",title:"The First Glimpse",body:"Some moments stay in our minds without making a sound. One of mine is seeing you in that pink lab coat at college. It was such a simple moment, but somehow it became a memory I still like looking back on.",quote:"I didn't know then that an ordinary college moment would become part of a story I treasure."},
+{date:"DECEMBER 12, 2026",title:"The First Hello",body:"December 23, 2025. A little hello on Instagram—and a conversation that began so simply. We were both preparing for our C programming exam, and neither of us could have known how many memories would follow that first conversation.",quote:"Some conversations begin with just one word, and slowly become part of your favourite memories."},
+{date:"DECEMBER 13, 2026",title:"The Day We Began",body:"February 1, 2026. A day that gave a new meaning to the connection we had been building. It wasn't about a perfect scene or perfect words. It was about choosing to give this bond a chance, with patience and sincerity.",quote:"The best beginnings are the ones we choose with an honest heart."},
+{date:"DECEMBER 14, 2026",title:"A Journey Together",body:"March 5, 2026. Our first bus journey together—and a day filled with little moments that felt important simply because we were sharing them. Sometimes, the journey itself becomes the memory.",quote:"It wasn't about where the bus was going. It was about the memory we were making along the way."},
+{date:"DECEMBER 15, 2026",title:"One Special Evening",body:"March 26, 2026. Sports day, the evening DJ, and a moment that became our first hug. A simple memory, but one that deserves its own little page because it meant something to both of us.",quote:"Some moments don't need a big explanation. Their meaning stays with us."},
+{date:"DECEMBER 16, 2026",title:"The Little Things",body:"Not every memory needs a special occasion. Sometimes it's just being in the same place, sharing an ordinary college day, or having a photograph that quietly brings the moment back. These two college photos belong here—not because they are extraordinary, but because they are ours.",quote:"Maybe they are just ordinary photos to someone else. To me, they are little pieces of our story.",photos:true},
+{date:"DECEMBER 17, 2026",title:"Our Little Adventure",body:"Our first time going out together beyond the usual college routine. The plan, the travel, and the time we made for that day turned it into a memory of its own. It reminds me that even a simple outing can become special when shared with someone who matters.",quote:"A little time together can turn an ordinary day into a story worth keeping."},
+{date:"DECEMBER 18, 2026",title:"Beyond the Moments",body:"A relationship is not made only of photographs or big milestones. It is also made of conversations, understanding, patience, small disagreements, and the effort to make things right. I appreciate the way we keep learning about each other and growing through the little things.",quote:"What matters most is not having perfect days, but continuing to understand each other."},
+{date:"DECEMBER 19, 2026",title:"A Little Something Ahead",body:"There is one more little surprise waiting at the end of this countdown. Until then, keep this thought with you: every page here was put together with care, because the memories behind it matter.",quote:"The final surprise is still ahead. For now, enjoy every little page."},
+{date:"DECEMBER 20, 2026",title:"A Day to Remember",body:"Today is my birthday, but I wanted this little countdown to keep being about the memories we share. This page is a small pause in the journey—a reminder that some of the best parts of a year are the people and moments that make it meaningful.",quote:"Another year, more memories—and gratitude for the people who make them matter.",special:true},
+{date:"DECEMBER 21, 2026",title:"Almost There",body:"We are getting close to the last page. Over these days, we've revisited a few beginnings, milestones, and ordinary moments. I hope this little journey has reminded you that the smallest memories can mean the most.",quote:"One more step, and the little countdown becomes its own memory."},
+{date:"DECEMBER 22, 2026",title:"The Final Door",body:"This is the last page before the surprise. Thank you for opening each little chapter and walking through these memories with me. Tomorrow, the countdown ends—and the final page is yours to discover.",quote:"The waiting ends tomorrow. The meaning behind it stays."}
 ];
-const titles = ["A secret beginning","A tiny clue","The first hello","A little question","A date to remember","The first journey","A familiar feeling","A night to remember","A mystery note","A little adventure","Unexpected happiness","Almost there","One last clue"];
-const dayNames = ["The beginning","A tiny clue","First hello","A question","A special date","A journey","A feeling","A special evening","A mystery","An adventure","A surprise","Almost there","The final teaser"];
-document.getElementById("login").addEventListener("submit",e=>{
- e.preventDefault();
- const value=document.getElementById("password").value;
- if(value===PASSCODE){document.getElementById("gate").classList.add("hidden");document.getElementById("site").classList.remove("hidden");renderDays();}
- else document.getElementById("error").textContent="That key doesn't seem right. Try again.";
-});
+const finalDay={date:"DECEMBER 23, 2026 · GRAND REVEAL",title:"A Little Surprise, Just for You",body:"You have reached the end of the countdown—but not the end of the memories. I made this little journey to revisit a few moments that mean something to me and to remind you that even the simplest days can become special when we remember them together.",quote:"This was never about making something perfect. It was about making something meaningful, one little memory at a time."};
+const $=id=>document.getElementById(id);
+$("login").addEventListener("submit",e=>{e.preventDefault();if($("password").value===PASSWORD){$("gate").classList.add("hidden");$("app").classList.remove("hidden");renderDays();}else{$("error").textContent="That doesn't seem to be the right password. Try again."; $("password").value="";}});
+function nowDay(){const now=new Date();const start=new Date(2026,11,10);const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());return Math.floor((today-start)/86400000)+1;}
 function renderDays(){
- const host=document.getElementById("days");
- const now=new Date();now.setHours(0,0,0,0);
- for(let i=0;i<13;i++){
-  const date=new Date(start);date.setDate(start.getDate()+i);
-  const unlocked=now>=date;
-  const b=document.createElement("button");b.className="day"+(i===0?" today":"")+(i===12?" special":"");b.disabled=!unlocked;
-  b.innerHTML=`<span class="num">DAY ${String(i+1).padStart(2,"0")} · DEC ${date.getDate()}</span><span class="name">${dayNames[i]}</span><span class="state">${unlocked?"Tap to discover":"Locked for now"}</span>`;
-  b.addEventListener("click",()=>showEntry(i));host.appendChild(b);
- }
+ const elapsed=nowDay();const canPreview=previewMode;
+ $("days").innerHTML="";
+ days.forEach((d,i)=>{const n=i+1;const unlocked=canPreview||n<=elapsed;const card=document.createElement("article");card.className="day "+(unlocked?"available":"locked")+(d.special?" special":"");card.innerHTML=`<div class="num">DAY ${String(n).padStart(2,"0")}</div><h3>${d.title}</h3><p>${d.date}</p><div class="status">${unlocked?"OPEN CHAPTER":"LOCKED · OPENS ON ITS DAY"}</div>`;if(unlocked)card.addEventListener("click",()=>openDay(d));$("days").appendChild(card);});
+ const revealUnlocked=canPreview||elapsed>=14;
+ const final=document.createElement("article");final.className="day special "+(revealUnlocked?"available":"locked");final.innerHTML=`<div class="num">DECEMBER 23</div><h3>Grand Reveal</h3><p>A final little page, just for you.</p><div class="status">${revealUnlocked?"OPEN FINAL PAGE":"COMING DECEMBER 23"}</div>`;if(revealUnlocked)final.addEventListener("click",()=>openDay(finalDay,true));$("days").appendChild(final);
+ const target=new Date(2026,11,23);const diff=Math.max(0,Math.ceil((target-new Date())/86400000));$("countdown").textContent=diff===0?"TODAY IS THE GRAND REVEAL":" "+diff+" DAYS UNTIL DECEMBER 23";
 }
-function showEntry(i){
- document.getElementById("panelDay").textContent=`DAY ${String(i+1).padStart(2,"0")} · DECEMBER ${10+i}, 2026`;
- document.getElementById("panelTitle").textContent=titles[i];
- document.getElementById("panelText").textContent=entries[i][1]+"\n\n"+entries[i][2];
- document.getElementById("panel").classList.add("show");
- document.getElementById("panel").scrollIntoView({behavior:"smooth",block:"nearest"});
-}
+function openDay(d,isFinal=false){$("modalDate").textContent=d.date;$("modalTitle").textContent=d.title;$("modalBody").textContent=d.body;$("modalQuote").textContent="“"+d.quote+"”";$("photoGrid").classList.toggle("hidden",!d.photos);if(isFinal)$("modal").querySelector(".modal-card").classList.add("final-card");else $("modal").querySelector(".modal-card").classList.remove("final-card");$("modal").classList.add("open");}
+$("close").addEventListener("click",()=>$("modal").classList.remove("open"));$("modal").addEventListener("click",e=>{if(e.target===$("modal"))$("modal").classList.remove("open");});document.addEventListener("keydown",e=>{if(e.key==="Escape")$("modal").classList.remove("open");});
 </script>
-</body>
-</html>
+</body></html>

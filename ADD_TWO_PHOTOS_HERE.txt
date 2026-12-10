@@ -1,0 +1,4 @@
+Place the two college photos in this folder and name them exactly:
+college-memory-1.jpg
+college-memory-2.jpg
+They will appear only on Day 7.
