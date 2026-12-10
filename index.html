@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17131d">
+<title>13 Days of Us ❤️</title>
+<style>
+:root{--bg:#17131d;--panel:#241d2b;--rose:#e9a6bd;--gold:#e8cf9b;--muted:#c1b4c2;--white:#fff8fb}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--white);background:radial-gradient(ellipse at 50% -10%,#503349 0%,transparent 55%),var(--bg);font-family:Georgia,serif}
+button,input{font:inherit}.hidden{display:none!important}
+#gate{min-height:100vh;display:grid;place-items:center;padding:24px}
+.gate-card{width:min(440px,100%);text-align:center;padding:34px 26px;border:1px solid #76566b;border-radius:24px;background:linear-gradient(145deg,#2b2231,#1e1925);box-shadow:0 25px 80px #0006}
+.symbol{font-size:42px;color:var(--rose);animation:pulse 2.4s infinite}
+@keyframes pulse{50%{transform:scale(1.12);opacity:.75}}
+.kicker{font:600 10px Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(38px,9vw,64px);font-weight:400;line-height:1.02;margin:18px 0 12px}
+h1 em{color:var(--rose);font-weight:400}.sub{font:13px/1.8 Arial,sans-serif;color:var(--muted)}
+input{width:100%;margin:22px 0 12px;padding:14px 16px;border:1px solid #76566b;border-radius:12px;background:#17131d;color:white;outline:none;text-align:center}
+input:focus{border-color:var(--rose)}.btn{border:0;border-radius:12px;padding:13px 20px;background:var(--rose);color:#281923;cursor:pointer;font:600 12px Arial,sans-serif;letter-spacing:.08em}
+.error{min-height:18px;color:#ffb4c1;font:12px Arial,sans-serif;margin-top:12px}
+main{width:min(920px,92%);margin:auto;padding:42px 0 65px}
+header{text-align:center}.orbit{height:112px;display:grid;place-items:center;position:relative;margin:10px auto}
+.orbit:before,.orbit:after{content:"";position:absolute;width:88px;height:88px;border:1px solid #e9a6bd55;border-radius:50%;animation:spin 14s linear infinite}
+.orbit:after{width:112px;height:112px;border-color:#e8cf9b33;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orbit span{font-size:42px;color:var(--rose);z-index:1}
+.subtitle{max-width:520px;margin:auto;font:13px/1.8 Arial,sans-serif;color:var(--muted)}
+.rule{height:1px;background:linear-gradient(90deg,transparent,#806579,transparent);margin:28px 0}
+.section-title{text-align:center;font-size:26px;font-weight:400;margin:0 0 8px}
+.section-note{text-align:center;font:12px Arial,sans-serif;color:var(--muted);margin:0 0 22px}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
+.day{min-height:100px;text-align:left;padding:13px 11px;border:1px solid #594655;border-radius:15px;color:var(--white);background:linear-gradient(145deg,#2b2231,#1e1925);cursor:pointer;transition:.22s}
+.day:hover:not(:disabled){transform:translateY(-3px);border-color:var(--rose)}
+.day:disabled{opacity:.48;cursor:not-allowed}.day .num{display:block;color:var(--gold);font:10px Arial,sans-serif;letter-spacing:.14em;margin-bottom:12px}
+.day .name{display:block;font-size:14px;line-height:1.35}.day .state{display:block;color:var(--muted);font:10px Arial,sans-serif;margin-top:9px}
+.day.today{border-color:var(--rose);box-shadow:inset 0 0 0 1px #e9a6bd44}.day.special{background:linear-gradient(145deg,#483044,#29202d);border-color:#b78c9e}
+.panel{display:none;margin-top:20px;padding:25px;border:1px solid #76566b;border-radius:18px;background:linear-gradient(145deg,#2b2231,#1d1824)}
+.panel.show{display:block;animation:rise .4s ease both}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.eyebrow{font:10px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.panel h2{font-weight:400;font-size:29px;color:var(--rose);margin:12px 0}
+.panel p{font:14px/1.9 Arial,sans-serif;color:#eee3ed;white-space:pre-line;margin:0}
+.footer{text-align:center;color:#9d8e9d;font:11px/1.8 Arial,sans-serif;margin-top:30px}
+@media(max-width:600px){main{padding-top:28px}.days{grid-template-columns:repeat(3,1fr);gap:8px}.day{min-height:92px;padding:11px 9px}.day .name{font-size:13px}}
+</style>
+</head>
+<body>
+<section id="gate">
+ <div class="gate-card">
+  <div class="symbol">♡</div>
+  <div class="kicker">A little something is waiting</div>
+  <h1>Just for <em>you</em></h1>
+  <p class="sub">Some stories have a little secret door.<br>Enter the key to open yours.</p>
+  <form id="login">
+   <input id="password" type="password" placeholder="Enter the secret password" autocomplete="off" aria-label="Password">
+   <button class="btn" type="submit">UNLOCK THE SURPRISE</button>
+  </form>
+  <div class="error" id="error" aria-live="polite"></div>
+ </div>
+</section>
+<main id="site" class="hidden">
+ <header>
+  <div class="kicker">A small countdown · December 2026</div>
+  <div class="orbit"><span>♥</span></div>
+  <h1>13 Days <em>of Us</em></h1>
+  <p class="subtitle">Not every surprise needs to be revealed at once.<br>A little clue, a little memory, and a little more curiosity each day.</p>
+ </header>
+ <div class="rule"></div>
+ <h2 class="section-title">Your little surprises</h2>
+ <p class="section-note">A new door opens each day. Come back whenever you like.</p>
+ <section class="days" id="days"></section>
+ <section class="panel" id="panel" aria-live="polite">
+  <div class="eyebrow" id="panelDay"></div>
+  <h2 id="panelTitle"></h2>
+  <p id="panelText"></p>
+ </section>
+ <p class="footer">Made with care, one little memory at a time. <span style="color:#e9a6bd">♥</span><br>Some surprises are worth waiting for.</p>
+</main>
+<script>
+/* A playful gate for a personal surprise, not strong security. */
+const PASSCODE = "Surendran Gokila Priya";
+const start = new Date(2026, 11, 10);
+const today = new Date(); today.setHours(0,0,0,0);
+const entries = [
+ ["A little beginning","A little something is waiting here. Not everything has to be revealed on the first day…","A small hello is all it takes to begin a story."],
+ ["A tiny clue","Some moments look ordinary when they happen. Later, they become the ones we keep close.","Keep this little clue safe."],
+ ["The first hello","December 23, 2025 — the day a conversation began.","One small message became the beginning of many memories."],
+ ["A question","What if the best memories are made from the simplest moments?","More of your story is waiting behind the next door."],
+ ["A date to remember","February 1, 2026 — a date that means something special to two people.","Some dates stay in the heart."],
+ ["A journey","A first journey together can turn an ordinary day into a favourite memory.","The little details matter most."],
+ ["A familiar feeling","A smile, a conversation, a moment you wish could last a little longer.","There is more to discover."],
+ ["A special day","A sports-day evening, music, and a memory worth keeping.","Some moments become part of your story."],
+ ["A little mystery","Not every clue gives away the whole story. Some are just here to make you smile.","The next reveal is getting closer."],
+ ["A memory outside the usual","A first outing can make a familiar place feel new.","A little adventure belongs in every story."],
+ ["A surprise visit","Sometimes, the best moments are the ones you didn't see coming.","One more secret is on its way."],
+ ["Tomorrow's little hint","You have found so many little pieces. Tomorrow, one more clue will appear.","The countdown is almost complete."],
+ ["The final teaser","Some stories deserve more than one page. Some memories deserve to be revisited.","A bigger surprise is waiting on December 23."]
+];
+const titles = ["A secret beginning","A tiny clue","The first hello","A little question","A date to remember","The first journey","A familiar feeling","A night to remember","A mystery note","A little adventure","Unexpected happiness","Almost there","One last clue"];
+const dayNames = ["The beginning","A tiny clue","First hello","A question","A special date","A journey","A feeling","A special evening","A mystery","An adventure","A surprise","Almost there","The final teaser"];
+document.getElementById("login").addEventListener("submit",e=>{
+ e.preventDefault();
+ const value=document.getElementById("password").value;
+ if(value===PASSCODE){document.getElementById("gate").classList.add("hidden");document.getElementById("site").classList.remove("hidden");renderDays();}
+ else document.getElementById("error").textContent="That key doesn't seem right. Try again.";
+});
+function renderDays(){
+ const host=document.getElementById("days");
+ const now=new Date();now.setHours(0,0,0,0);
+ for(let i=0;i<13;i++){
+  const date=new Date(start);date.setDate(start.getDate()+i);
+  const unlocked=now>=date;
+  const b=document.createElement("button");b.className="day"+(i===0?" today":"")+(i===12?" special":"");b.disabled=!unlocked;
+  b.innerHTML=`<span class="num">DAY ${String(i+1).padStart(2,"0")} · DEC ${date.getDate()}</span><span class="name">${dayNames[i]}</span><span class="state">${unlocked?"Tap to discover":"Locked for now"}</span>`;
+  b.addEventListener("click",()=>showEntry(i));host.appendChild(b);
+ }
+}
+function showEntry(i){
+ document.getElementById("panelDay").textContent=`DAY ${String(i+1).padStart(2,"0")} · DECEMBER ${10+i}, 2026`;
+ document.getElementById("panelTitle").textContent=titles[i];
+ document.getElementById("panelText").textContent=entries[i][1]+"\n\n"+entries[i][2];
+ document.getElementById("panel").classList.add("show");
+ document.getElementById("panel").scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+</script>
+</body>
+</html>
